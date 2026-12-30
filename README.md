@@ -6,7 +6,7 @@
  
  - 🏛 I am Engineering Passout in 2022.
    
- - 🔭I Have 5 years of Experience in Corporate, Currently Working as **FullStack Developer** .
+ - 🔭I Have 4.5 years of Experience in Corporate, Currently Working as **FullStack Developer** .
   
  - 📫 How to reach me **abhijitmore909@gmail.com**
  
